@@ -10,9 +10,9 @@ In my state, incidents involving infants and animals being left in hot cars are 
 
 
 ### Technologies Used
--HTML
--CSS
--JavaScript
+- HTML
+- CSS
+- JavaScript
 
 
 ### Acknowledgements
